@@ -1,5 +1,5 @@
 // Greece-2026 offline service worker
-const CACHE = 'greece2026-v1';
+const CACHE = 'greece2026-v2';
 const ASSETS = [
   './',
   './index.html',
